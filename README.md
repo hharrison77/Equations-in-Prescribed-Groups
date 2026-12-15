@@ -57,12 +57,16 @@ All declarations live in the namespace `Noether`. The whole development compiles
 | `Sₙ` (affect-free equation): `σ₁, …, σₙ` | `isMinimalBasis_esymm` |
 | Four-group: `σ₁, vw/u, wu/v, uv/w` | `KleinFour.isMinimalBasis` (`Section2/KleinFour.lean`) |
 | Groups of order eight (reduction to the symmetric group of two of `φ₂, φ₃, φ₄`) | `Dihedral.isMinimalBasis` (`Section2/Dihedral.lean`): explicit basis `σ₁, vw/u, u², u(v² + w²)/(vw)` for `D₄ = V ∪ (01)V` |
+| Abel's basis for the cyclic group of order three | `cyclic_cubic` (`Section2/Cyclic.lean`): if `z₀ + z₁ + z₂ = 0`, then `t = z₁/z₀` has degree `≤ 3` over `K(z₀z₁z₂/τ₂, z₁/z₀ + z₂/z₁ + z₀/z₂)`, and that field together with `t` contains the `zᵢ` |
+| `A₃` (degree 3) | `Cyclic.isMinimalBasis`: `σ₁, τ₃/τ₂, z₁/z₀ + z₂/z₁ + z₀/z₂`, where `zᵢ = 3xᵢ − σ₁`; `Cyclic.A₃_eq_alternatingGroup` |
+| "the alternating group passes into the cyclic group of `φ₂, φ₃, φ₄`" | `Alternating.smul_p_g` (the 3-cycle maps `φ₂ ↦ φ₄ ↦ φ₃ ↦ φ₂`) and `KleinFour.basis_mem_genusField` (`V` fixes them) |
+| `A₄` | `Alternating.isMinimalBasis` (`Section2/Alternating.lean`): `σ₁, φ₂ + φ₃ + φ₄`, and Abel's two invariants of `zᵢ = 2φᵢ − φⱼ − φₖ`; `Alternating.A₄_eq_alternatingGroup` |
 
 ### Deviations from the paper
 
 * **Number fields and characteristic.** Noether works over number fields. Here `Ω` is an
-  arbitrary field `K`. The four-group and `D₄` bases assume `2 ≠ 0`, and the reduction lemma
-  assumes characteristic 0 and `n ≥ 3`. §1 needs no assumption on the characteristic.
+  arbitrary field `K`. The four-group and `D₄` bases assume `2 ≠ 0`. The `A₃` and `A₄` bases and
+  the reduction lemma assume characteristic 0 (the reduction lemma also needs `n ≥ 3`). §1 needs no assumption on the characteristic.
 * **"Has group `Γ`"** is stated for a chosen numbering of the roots (`IsRootSystem`), which
   requires distinct roots. Noether's `Γ` is likewise a permutation group of numbered roots.
 * **Singular values.** Instead of Noether's `H₁(α)⋯Hₙ(α) ≠ 0` (which depends on chosen
@@ -78,9 +82,8 @@ All declarations live in the namespace `Noether`. The whole development compiles
 
 * The theorems of **Lüroth** and **Castelnuovo**, which the paper uses for the general existence
   of minimal bases in degrees 3 and 4.
-* The **alternating groups** `A₃` and `A₄`. They reduce to the cyclic group of order 3, for which
-  Noether cites Abel's rational basis.
-* The **cyclic group of order 4**, the general claim that `S₄` permutes `φ₂, φ₃, φ₄`, and
-  Seidelmann's analysis of the singular values.
-* The final claim for all groups of degree 3 and 4. It is proved here only for `S₃`, `S₄`
-  (`isMinimalBasis_esymm`), `V` and `D₄`.
+* The **cyclic group of order 4**. It does not contain `V`, and the paper covers it only through
+  the footnote on Abelian groups. Also left out: Seidelmann's analysis of the singular values.
+* The final claim for *all* groups of degree 3 and 4 (intransitive ones included). Proved here:
+  the transitive groups `S₃`, `A₃` and every transitive group of degree 4 that contains `V`
+  (`S₄`, `A₄`, `D₄`, `V`). That is all of them except `C₄`.
