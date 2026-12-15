@@ -1,0 +1,14 @@
+name = "EquationsInPrescribedGroups"
+defaultTargets = ["EquationsInPrescribedGroups"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "efb448445f31fa215b43ce9f0d58418a72679e45"
+
+[[lean_lib]]
+name = "EquationsInPrescribedGroups"
