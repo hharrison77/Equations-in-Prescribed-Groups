@@ -8,3 +8,5 @@ import EquationsInPrescribedGroups.Specialization
 import EquationsInPrescribedGroups.Hilbert
 import EquationsInPrescribedGroups.Section2.Criterion
 import EquationsInPrescribedGroups.Section2.KleinFour
+import EquationsInPrescribedGroups.Section2.Dihedral
+import EquationsInPrescribedGroups.Section2.Reduction
