@@ -1,1 +1,3 @@
 import EquationsInPrescribedGroups.Basic
+import EquationsInPrescribedGroups.GroupOfEquation
+import EquationsInPrescribedGroups.GenericEquation
