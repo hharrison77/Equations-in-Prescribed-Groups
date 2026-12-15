@@ -3,3 +3,6 @@ import EquationsInPrescribedGroups.GroupOfEquation
 import EquationsInPrescribedGroups.GenericEquation
 import EquationsInPrescribedGroups.Transcendence
 import EquationsInPrescribedGroups.BaseChange
+import EquationsInPrescribedGroups.Evaluation
+import EquationsInPrescribedGroups.Specialization
+import EquationsInPrescribedGroups.Hilbert
