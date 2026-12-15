@@ -6,3 +6,5 @@ import EquationsInPrescribedGroups.BaseChange
 import EquationsInPrescribedGroups.Evaluation
 import EquationsInPrescribedGroups.Specialization
 import EquationsInPrescribedGroups.Hilbert
+import EquationsInPrescribedGroups.Section2.Criterion
+import EquationsInPrescribedGroups.Section2.KleinFour
